@@ -101,6 +101,14 @@ th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);verti
 th{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 td.num{font-variant-numeric:tabular-nums}
 @media (prefers-reduced-motion:reduce){.bar span{transition:none}}
+.flow{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+.flow .ex{font-style:italic;font-size:.82rem}
+.tblwrap{overflow-x:auto}
+.tbl{width:100%;border-collapse:collapse;font-size:.93rem}
+.tbl th,.tbl td{border-top:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+details.script{margin-top:10px}
+details.script summary{cursor:pointer}
+details.script ol{display:flex;flex-direction:column;gap:6px;margin-top:10px}
 </style>
 
 <header class="top gut"><div class="col">
@@ -133,7 +141,16 @@ var RULES=[
  ['Offer a small first yes','A lab test or an inspection is easy to agree to and builds the relationship. Big programs follow trust.',
   "So do you want the full three-year program?","The first step is a quick lab test, so we're deciding on facts. Shall we start there?"]
 ];
-var FLOW=[['Open','Set the agenda: what we\'ll look at, and that "no" is fine.'],['Ask','What do they see? Why does it matter? What worries them?'],['Explain','The problem in plain words, using the guide.'],['Recommend','What we\'d do and what it can\'t do.'],['Next step','A clear yes, no, or small first step.']];
+var FLOW=[["1 Bond","Make it easy to talk candidly.","\"I was out by your place Tuesday. The river birches look a lot better than last spring.\""],["2 Up-front contract","Agree the purpose, the time, both agendas, and how it ends, with no as an OK answer.","\"By the end you'll either say it makes sense or it doesn't. Either is fine. Fair?\""],["3 Pain","Find the problem they care about, and why it matters to them.","\"You said the hemlocks are your privacy. What happens if they keep thinning?\""],["4 Budget","Money, and the time and effort they'll put in. Talk range before the proposal.","\"Some do it all this year, some stage it over two. Which is closer to you?\""],["5 Decision","Who decides, how, and by when. Invite them early.","\"Besides you, who weighs in on the yard? Should they be on the call?\""],["6 Fulfilment","Present only what fixes the pain they told you about, then ask if it does.","\"You wanted the screen kept. That's the two treatments and the soil work. Does that cover it?\""],["7 Post-sell","Protect the yes: check for second thoughts and confirm what happens next.","\"When it lands Thursday, is there anything that would stop you approving it?\""]];
+var SUBMARINE=1;
+var UFC_PARTS=[["Purpose","\"The point of today is to go through what I found on the walk.\""],["Time","\"I've set aside about fifteen minutes. Still good?\""],["Their agenda","\"What do you want to make sure we get to?\""],["Our agenda","\"I'll have a few questions about how you use the back yard.\""],["Outcome, with no allowed","\"By the end you'll tell me the plan makes sense and I'll email it Thursday, or that it doesn't and we'll change it or stop. Either is fine. Fair?\""]];
+var FUNNEL_LEVELS=[["What they see","\"The leaves on the dogwood have spots.\""],["What it costs them","\"It's the tree in every photo of the house. We list in the spring.\""],["How they feel","\"My dad planted it. I'd hate to lose it on my watch.\""]];
+var FUNNEL_QS=["Tell me more about that.","Can you give me an example? When did you first notice it?","How long has that been going on?","What have you tried so far?","How did that work out?","What has it cost you so far, in money, time, or the yard you wanted?","How do you feel about that?","Have you given up on fixing it, or is it still something you want solved?"];
+var REVERSES=[["\"Is the tree going to die?\"","\"That's the right thing to ask. What are you seeing that worries you?\" Then answer honestly."],["\"Do you guarantee it?\"","\"Good question. What would you want a guarantee to cover?\""],["\"Can you come this week?\"","\"Possibly. What's happening that makes this week matter?\""],["\"Why is it more this year?\"","\"Fair to ask. Is it the amount, or not knowing what changed?\""],["\"What would you do?\"","\"I'll tell you. First, what matters most to you about it?\""]];
+var NEGREV_OK=["\"Honestly, this cedar may not be worth treating; it's shaded out. Want to put that toward the oak?\"","\"It may be that the full program is more than you need this year. What if we kept the two that matter?\"","\"If it's not the right time, it's OK to say no. I'd rather know.\""];
+var NEGREV_NEVER=["\"This price is only good until Friday.\" (not true)","\"I can't promise we'll have room if you wait.\" (unless it's true)","Implying a tree will die to create urgency"];
+var HOUSE_RULES=["CSRs never quote a price, a range or a percentage. Only the arborist prices, through the proposal.","The only incentive is the prepay: 5% off multi-visit programs paid by February 28. No other discounts.","Nothing is scheduled or charged until the client approves the emailed proposal.","Add-ons go on the proposal as recommended or optional lines, never only in the notes.","A CSR never cancels or declines a program on the phone. The assigned arborist verifies it.","The way out you offer must be real. Honest takeaways only."];
+var MODEL_SCRIPTS=[{"title":"On-site estimate: new PHC client","who":"Arborist, at the property","steps":[["Prepare",["Read the lead notes for the real reason they called and who decides. If the decision-maker isn't coming, call ahead: \"Would it help to have [spouse] there? We can move it.\""]],["Bond",["\"[CSR] said you're worried about the oak before winter storms. Is that the main thing?\""]],["Up-front contract",["\"Here's what I'd suggest. We walk the property together, about thirty minutes. I'll ask a lot of questions; tell me what matters to you. Is there anything you want to be sure we cover?\"","\"At the end, you'll either tell me this makes sense and I'll email a proposal, or you'll tell me it doesn't. Either is fine. Fair?\""]],["Pain (on the walk)",["Stop at each problem and ask before you explain: \"What have you noticed here?\"","\"How long has it looked like that? What have you tried?\"","\"If it got worse, what would that mean for you?\" … \"How do you feel about that?\"","People believe what they discover. Point, show, let them see the scale or the stripes."]],["Budget (standing still, before you write anything)",["\"Some people protect everything at once. Some start with the two trees that matter most and add the rest later. Which is closer to you?\"","Bracket with real numbers from RTEC pricing: \"Just the hemlocks is about [A]. The hemlocks plus the soil work is about [B]. Which is closer to what you had in mind?\"","Mention the prepay once, not as a closer: \"Paid up front by February 28th, it's 5% off.\""]],["Decision",["\"If the proposal says what we've just agreed, what happens next on your side? Anyone else who'll look at it?\""]],["Fulfilment (only their pain)",["\"You told me the oak over the house and the hemlock screen are what matter. So I'd do [X] and [Y]. Does that cover it?\"","If no: \"What's missing?\" You're back in pain, and that's fine. Anything else goes on the proposal as an optional line, not in the pitch."]],["Post-sell and recap",["\"You'll have it by [day]. You approve it online, and nothing is scheduled or charged until you do. If it says exactly this, is there any reason it wouldn't be a yes?\"","\"So: [X] and [Y], about [B], in your inbox by [day]. Anything I've got wrong?\""]]],"rules":["Numbers come from RTEC pricing, never from memory.","One-off residential work takes a 50% deposit on scheduling.","If it's a no on site, take it: \"Shall I write it up anyway, or would you rather I didn't?\""]},{"title":"Phone update after the renewal walk","who":"Arborist, by phone","steps":[["Prepare (5 minutes)",["Your walk notes and photos, the service history (know any missed round before they raise it), the proposal as it stands, and who's on the account."]],["Bond",["\"Hi [client], it's [arborist] from RTEC. I was out at your place Tuesday. The [something specific and true] looks great.\""]],["Up-front contract",["\"I've set aside about fifteen minutes to go through what I saw and the plan for next year. Still a good time? … What do you want to be sure we cover?\"","\"By the end, you'll tell me the plan makes sense and I'll email it by [day], or that it doesn't and we'll change it. Either is fine. Fair?\""]],["Pain (theirs first)",["\"Before I tell you what I saw: how has the yard been for you this year? Anything that bothered you?\"","Then your findings, as questions: \"The hemlocks by the fence are thinning at the top. Have you noticed? … What do they do for you out there?\""]],["Budget",["\"Next year's plan comes to about [X], roughly where this year was plus the adjustment. With [the added treatment] it'd be about [Y]. Is that the range you'd expect?\"","If the number's a problem, re-scope rather than discount: \"What would you want to keep if we trimmed it back?\""]],["Decision",["\"Is this your call, or does [spouse] want to see it too? When it lands, do you usually approve straight off, or sit down with it at the weekend?\""]],["Fulfilment",["\"You told me the screen matters, so I've kept the two hemlock treatments and added soil care to help them recover. Everything else stays the same. Does that cover it?\"","Nothing to change? Say so: \"Honestly, it's working. I'd keep it exactly as it is.\""]],["Post-sell and recap",["\"I'll email it by [day]. Nothing is scheduled or charged until you approve it. Anything that might stop you going ahead? Anyone else who might see it differently?\"","\"So: [plan], about [Y], by [day]. Anything I've got wrong?\""]]],"rules":["Service-flagged client? Call first, own the miss in the first sentence, and offer the agreed remedy before any talk of next year.","Log their reasons in Comments, in their words, and set the Renewal Status on the proposal.","Send within 5 working days of the call."]},{"title":"CSR: new PHC enquiry by phone","who":"CSR / office","steps":[["Bond and up-front contract",["\"Thanks for calling RTEC. I can help with that. Can I ask a few quick questions so the right arborist calls you back? It takes about two minutes.\""]],["Pain (questions 1 to 3 only)",["\"Tell me more about what you're seeing.\"","\"When did you first notice it?\"","\"How long has it been going on?\""]],["Budget (priorities only, no numbers)",["\"Is this something you'd want handled this season, or are you planning ahead?\""]],["Decision",["\"Is it just you, or would anyone else want to be there when the arborist visits?\""]],["Next step",["\"[Arborist] will call you by [day] to set up a time. Is this the best number?\"","Recap: \"So, the oak by the drive, starting to thin this spring, and [arborist] calls you by [day]. Anything I missed?\""]]],"rules":["Never quote a price, a range or a percentage. If pushed: \"I'd rather not give you half a number. [Arborist] will give you a ballpark before anything is written up.\" The only number a CSR may give is the prepay: 5% off by Feb 28.","Commercial and trade-partner accounts: no price talk at all.","Write the real reason and the decision-maker in the lead notes, and tell the arborist the same day."]}];
 
 var CARDS=[
  ['bls','Xylella fastidiosa','A germ that clogs the tree\'s water pipes'],
@@ -156,7 +173,7 @@ var CARDS=[
  ['hwa','Horticultural oil','A light, plant-safe oil that smothers the insects'],
  ['hwa','Crawlers','The tiny young that spread on wind, birds and deer']
 ];
-var TOPIC={all:'All topics',program:'PHC programs',cpp:'Canopy Protection',eab:'Ash borer',slf:'Lanternfly',boxwood:'Boxwood',hwa:'Hemlock adelgid',scale:'Scale',bls:'Leaf scorch',soil:'Soil & roots',winterprune:'Winter pruning',winterprotect:'Winter protection',ornamental:'Ornamental maintenance pruning',lacebug:'Lace bugs',mites:'Spider mites',bagworm:'Bagworms',jbeetle:'Japanese beetles',anthracnose:'Anthracnose',bld:'Beech leaf disease',construction:'Construction',crz:'Root zone restoration',tgr:'Growth regulator',mosquito:'Mosquito & tick'};
+var TOPIC={all:'All topics',program:'PHC programs',sandler:'Sandler moves',cpp:'Canopy Protection',eab:'Ash borer',slf:'Lanternfly',boxwood:'Boxwood',hwa:'Hemlock adelgid',scale:'Scale',bls:'Leaf scorch',soil:'Soil & roots',winterprune:'Winter pruning',winterprotect:'Winter protection',ornamental:'Ornamental maintenance pruning',lacebug:'Lace bugs',mites:'Spider mites',bagworm:'Bagworms',jbeetle:'Japanese beetles',anthracnose:'Anthracnose',bld:'Beech leaf disease',construction:'Construction',crz:'Root zone restoration',tgr:'Growth regulator',mosquito:'Mosquito & tick'};
 CARDS=CARDS.concat([
  ['program','Integrated pest management (IPM)','We look first and treat only what needs it'],
  ['program','Monitoring / scouting','An arborist checks your trees through the season'],
@@ -206,7 +223,15 @@ CARDS=CARDS.concat([
  ["cpp", "PHCI visit", "An inspection visit: an arborist checks every tree and shrub"],
  ["cpp", "Canopy Protection Program", "Our most complete care: five or more inspection visits a season, treating what we find"],
  ["cpp", "Resilience Support", "A soil treatment that helps trees defend against some root diseases"],
- ["cpp", "Bio-stim / soil care visit", "Feeding the soil so roots stay strong, on its own visit day"]
+ ["cpp", "Bio-stim / soil care visit", "Feeding the soil so roots stay strong, on its own visit day"],
+ ["sandler","Client: \"How much is it?\" (arborist)","Fair question. Before I give you a number, what would you want included? … Just the hemlocks is about A; with the soil work, about B. Which is closer?"],
+ ["sandler","Client: \"How much is it?\" (CSR)","Fair question. I'd rather not give you half a number. The arborist will give you a ballpark before anything is written up. Is price the main thing on your mind?"],
+ ["sandler","Client: \"I need to think about it.\"","Of course. Usually that means something doesn't sit right, the price is more than expected, or it's a no. Any of those is fine. Which is it for you?"],
+ ["sandler","Client: \"Just email me a quote.\"","Happy to. Can I take two minutes first to tell you the one thing I'd change and why, so the email isn't a surprise?"],
+ ["sandler","Client: \"I need to ask my husband.\"","Makes sense; it's both your yard. What do you think he'll ask? Would it help if I explained it to him directly?"],
+ ["sandler","Client: \"Is the tree going to die?\"","That's the right thing to ask. What are you seeing that worries you? … (then answer honestly)"],
+ ["sandler","Client: \"We got a cheaper quote.\"","Thanks for telling me. What made you look around? … If they're doing what you need, that's fine. Can I mention the one thing I'd check in their plan?"],
+ ["sandler","Client: \"Do I really need all this?\"","Good question; ask it every year. What made you wonder? … Here's what I saw. And honestly, the [X] is the one I'd drop first."]
 ]);
 
 /* question bank: id, guide, scenario, correct, [wrong...], why */
@@ -435,7 +460,15 @@ var Q=[
  ["cp2", "cpp", "A client asks, \"So the Canopy Protection Program means you spray five times a year?\" Best answer?", "No. It's five or more inspection visits. We look at every tree and shrub and treat only what needs it.", ["Yes, five full sprays of everything.", "We spray at every visit, to be safe.", "Only if you pay for the premium tier."], "Inspection first, treatment only when it's worth it. That's the value, and it's the truth."],
  ["cp3", "cpp", "You're the CSR. A caller asks, \"What does the Canopy Protection Program cost?\" What do you say?", "Our arborist prices it after looking at your trees, so it fits what you have. Can I have them call you?", ["It's usually around a few hundred dollars a visit.", "It's 5% more than last year.", "It's the same price for every property."], "CSRs never quote a price or a percentage. The price comes from the arborist's proposal."],
  ["cp4", "cpp", "A client says the hemlocks are the only plants they care about, and there's nothing else of value on the property. Best response?", "Then the targeted program is probably the right fit. Is there anything else here you'd be upset to lose?", ["You'll regret it if you don't take the full program.", "The full program is required for hemlock treatment.", "Let me just add the full program and you can cancel later."], "The way out you offer has to be real. Right-size the program; trust is worth more than one upsell."],
- ["cp5", "cpp", "At the yearly review, a Canopy Protection client mentions the boxwoods by the door came out of winter brown. Best next line?", "\"How did that look to you? Winter Protection can cut that browning a lot, though it can't promise none. Worth adding?\"", ["\"Winter Protection guarantees no browning.\"", "\"Let me add every add-on so you're fully covered.\"", "\"Brown boxwoods mean they're dying; replace them.\""], "Match one add-on to what the client told you, and say honestly what it can't do."]
+ ["cp5", "cpp", "At the yearly review, a Canopy Protection client mentions the boxwoods by the door came out of winter brown. Best next line?", "\"How did that look to you? Winter Protection can cut that browning a lot, though it can't promise none. Worth adding?\"", ["\"Winter Protection guarantees no browning.\"", "\"Let me add every add-on so you're fully covered.\"", "\"Brown boxwoods mean they're dying; replace them.\""], "Match one add-on to what the client told you, and say honestly what it can't do."],
+ ["sd1","program","You arrive for an on-site estimate with a new client. Which opening is best?","Let's walk it together for about thirty minutes. Tell me what matters to you. At the end you'll tell me it makes sense or it doesn't. Either is fine. Fair?",["Let me show you our full program brochure first.","I've already seen the problem from the street. Here's what you need.","Let's get started, I've got another stop after this."],"Open with an up-front contract: purpose, time, their agenda, and an outcome where no is allowed."],
+ ["sd2","program","On the walk, the client says, \"The dogwood has spots.\" What's your next line?","Tell me more. When did you first notice it?",["That's anthracnose. We'll spray it next week.","Don't worry about it, spots are normal.","Our fungicide program covers that."],"Don't present before you find the pain. Go down the funnel first: what they see, what it costs, how they feel."],
+ ["sd3","program","A client asks, \"Is the tree going to die?\" Best response?","That's the right thing to ask. What are you seeing that worries you? … then answer honestly.",["Yes, unless you sign up today.","No, definitely not.","It's hard to say, trees are complicated."],"Soften, reverse to learn why they ask, then always give an honest answer. Never fear-sell."],
+ ["sd4","program","Which of these is an honest negative reverse?","Honestly, the cedar may not be worth treating; it's shaded out. Want to put that toward the oak?",["This price is only good until Friday.","If you wait, I can't promise the tree will make it.","Our schedule is almost full, so you'd better decide today."],"A negative reverse only works because it's true. Fake deadlines and fear break trust."],
+ ["sd5","program","At the end of the visit the client says, \"I need to think about it.\" Best response?","Of course. Usually that means something doesn't sit right, the price is more than expected, or it's a no. Any of those is fine. Which is it for you?",["Sure, I'll call you next week.","The prepay discount won't last forever.","What's there to think about? It's a great deal."],"\"Think it over\" usually means a skipped step or a polite no. Find out which, kindly."],
+ ["sd6","program","When should you find out whether a spouse or a board also decides?","In the up-front contract, before you present anything.",["After the proposal is sent.","Only if the client brings it up.","At the very end of the visit, after the price."],"The decision step belongs early. An absent decision-maker is the most common way a yes falls apart."],
+ ["sd7","program","You're the CSR. A caller says, \"Just give me a ballpark.\" Best response?","I'd rather not give you half a number. Our arborist will look and give you a range before anything is written up. Can they call you tomorrow?",["Most jobs are around four hundred dollars.","It's about 5% more than last year.","Look at our website for prices."],"CSRs never quote a price, range or percentage. Reverse, note what matters, and route to the arborist."],
+ ["sd8","program","The client has just agreed to the plan. What do you say next?","I'll email it by Thursday. Nothing is scheduled or charged until you approve it. Is there anything that would stop you approving it when it lands?",["Great, we'll start Monday.","I'll schedule it now and send the bill after.","Thanks! I'll let you go before you change your mind."],"Post-sell protects the yes and states the real next step: nothing happens until the client approves the emailed proposal."]
 ];
 
 /* ---------- helpers ---------- */
@@ -458,6 +491,36 @@ Promise.all([window.claude&&claude.use?claude.use('db'):null, window.claude&&cla
 }).catch(function(){}).then(function(){ if(current==='quiz'&&!quiz) route(); if(current==='team') route(); });
 
 /* ---------- views ---------- */
+function sandlerSections(){
+  var f=document.createDocumentFragment();
+  function tbl(head,rows){return el('div',{class:'tblwrap'},[el('table',{class:'tbl'},[el('thead',null,[el('tr',null,head.map(function(x){return el('th',{text:x});}))]),
+    el('tbody',null,rows.map(function(r){return el('tr',null,r.map(function(x){return el('td',{text:x});}));}))])]);}
+  f.appendChild(el('section',{class:'card'},[el('h2',{text:'Step 2: the up-front contract'}),
+    el('p',{class:'muted',text:'The single most useful habit. Open every call, every visit and every change of topic with a short agreement in five parts, and get a yes out loud.'}),
+    tbl(['Part','Say'],UFC_PARTS)]));
+  f.appendChild(el('section',{class:'card'},[el('h2',{text:'Step 3: find the pain'}),
+    el('p',{class:'muted',text:'Clients describe problems at three depths, and act on the third. Walk down with open questions, and don\'t rush to the fix.'}),
+    tbl(['Level','It sounds like'],FUNNEL_LEVELS),el('h3',{text:'The pain funnel, in order'}),
+    el('ol',null,FUNNEL_QS.map(function(q){return el('li',{text:'“'+q+'”'});})),
+    el('p',{class:'muted',text:'CSRs use only the first three, enough to brief the arborist. Diagnosis is the arborist\'s job.'})]));
+  f.appendChild(el('section',{class:'card'},[el('h2',{text:'Reversing: answer a question with a question, then answer it'}),
+    el('p',{class:'muted',text:'Soften first, ask why they\'re asking, then always give an honest answer. Reversing without answering feels evasive.'}),
+    tbl(['Client asks','Soften and reverse'],REVERSES)]));
+  f.appendChild(el('section',{class:'card'},[el('h2',{text:'The honest way out (negative reverse)'}),
+    el('p',{class:'muted',text:'Step back instead of pushing, so the client moves forward on their own. It only works because it\'s true.'}),
+    el('div',{class:'pair'},[el('div',{class:'yes'},[el('b',{text:'Use'})].concat(NEGREV_OK.map(function(x){return el('p',{text:x});}))),
+      el('div',{class:'no'},[el('b',{text:'Never'})].concat(NEGREV_NEVER.map(function(x){return el('p',{text:x});})))])]));
+  f.appendChild(el('section',{class:'card'},[el('h2',{text:'House rules come first'}),
+    el('p',{class:'muted',text:'Technique is how we say it. RTEC\'s rules decide what we\'re allowed to say.'}),
+    el('ul',null,HOUSE_RULES.map(function(x){return el('li',{text:x});}))]));
+  var ms=el('section',null,[el('h2',{text:'Model scripts'}),el('p',{class:'muted',text:'Read them out loud a few times. Then make the words your own; keep the order.'})]);
+  MODEL_SCRIPTS.forEach(function(m){
+    ms.appendChild(el('details',{class:'card script'},[el('summary',null,[el('b',{text:m.title}),el('span',{class:'muted',text:'  '+m.who})]),
+      el('ol',null,m.steps.map(function(st){return el('li',null,[el('b',{text:st[0]+'. '})].concat(st[1].map(function(x){return el('span',{text:x+' '});})));})),
+      (m.rules&&m.rules.length)?el('p',{class:'muted',text:'House rules: '+m.rules.join(' ')}):null]));});
+  f.appendChild(ms);
+  return f;
+}
 function learn(){
   var f=document.createDocumentFragment();
   f.appendChild(el('section',{class:'card'},[el('h2',{text:'Why this matters'}),
@@ -467,11 +530,12 @@ function learn(){
     el('div',{class:'pair'},[el('div',{class:'no'},[el('b',{text:'Instead of'}),r[2]]),el('div',{class:'yes'},[el('b',{text:'Say'}),r[3]])])])]));});
   f.appendChild(el('section',null,[el('h2',{text:'Five rules for every conversation'}),ol]));
   var flow=el('div',{class:'flow'});
-  FLOW.forEach(function(s){flow.appendChild(el('div',null,[el('b',{text:s[0]}),el('span',{class:'muted',text:s[1]})]));});
-  f.appendChild(el('section',null,[el('h2',{text:'The shape of a visit'}),el('p',{class:'muted',text:'Every client conversation follows the same five beats. Most lost sales skip the second one.'}),flow]));
+  FLOW.forEach(function(s){flow.appendChild(el('div',null,[el('b',{text:s[0]}),el('span',{class:'muted',text:s[1]}),s[2]?el('span',{class:'ex',text:s[2]}):null]));});
+  f.appendChild(el('section',null,[el('h2',{text:'The shape of every conversation: seven steps'}),el('p',{class:'muted',text:'Every call and visit follows the same seven steps, in order, closing each before the next. Most lost sales skip step 3 (pain) or present at step 6 before finding it. Adapted from the Sandler selling system (Sandler is a trademark of Sandler Systems, LLC; RTEC is not affiliated).'}),flow]));
+  f.appendChild(sandlerSections());
   var gl=el('div',{class:'row'});['program','eab','slf','boxwood','hwa','scale','bls','soil'].forEach(function(g){gl.appendChild(el('a',{class:'btn ghost',href:GUIDES+'#'+g,target:'_blank',rel:'noopener',text:TOPIC[g]}));});
   f.appendChild(el('section',{class:'card'},[el('h2',{text:'Use the client guides'}),
-    el('p',{text:'Each client guide has rep notes with a one-line message, questions to ask, a jargon translator, honesty rules and answers to hesitation. Read the rep notes for all of them before the quiz. Printed one-page versions are available from your manager for clients who prefer paper. On a visit, hand the client your tablet at "Is this what I\'m seeing?" and let them tick the boxes.'}),gl]));
+    el('p',{text:'Each client guide has rep notes with a one-line message, a pain funnel, a full script in the seven-step order, a jargon translator, honesty rules and answers to hesitation. Read the rep notes for all of them before the quiz. Printed one-page versions are available from your manager for clients who prefer paper. On a visit, hand the client your tablet at "Is this what I\'m seeing?" and let them tick the boxes.'}),gl]));
   f.appendChild(el('div',{class:'row'},[el('a',{class:'btn',href:'#practice',text:'Next: practice plain English'})]));
   return f;
 }
@@ -479,18 +543,18 @@ function learn(){
 var filter='all';
 function practice(){
   var f=document.createDocumentFragment();
-  f.appendChild(el('section',null,[el('h2',{text:'Say it plainly'}),el('p',{class:'muted',text:'Each card shows a technical term. Say out loud how you\'d explain it to a homeowner, then tap the card to compare.'})]));
+  f.appendChild(el('section',null,[el('h2',{text:'Say it plainly'}),el('p',{class:'muted',text:'Each card shows a technical term. Say out loud how you\'d explain it to a homeowner, then tap the card to compare. Sandler moves cards show something a client says: say your response out loud first.'})]));
   var chips=el('div',{class:'filters',role:'group','aria-label':'Filter by problem'});
   Object.keys(TOPIC).forEach(function(k){chips.appendChild(el('button',{class:'chip','aria-pressed':String(filter===k),text:TOPIC[k],onclick:function(){filter=k;route();}}));});
   f.appendChild(chips);
   var grid=el('div',{class:'cards'});
   CARDS.filter(function(c){return filter==='all'||c[0]===filter||c[0]==='all';}).forEach(function(c){
-    var b=el('button',{class:'flash','aria-expanded':'false'},[el('span',{class:'k',text:TOPIC[c[0]]}),el('span',{class:'t',text:c[1]}),el('span',{class:'muted',text:'Tap to see the plain version'})]);
-    b.addEventListener('click',function(){var open=b.classList.toggle('open');b.setAttribute('aria-expanded',String(open));b.lastChild.textContent=open?('“'+c[2]+'”'):'Tap to see the plain version';b.lastChild.className=open?'':'muted';});
+    var b=el('button',{class:'flash','aria-expanded':'false'},[el('span',{class:'k',text:TOPIC[c[0]]}),el('span',{class:'t',text:c[1]}),el('span',{class:'muted',text:(c[0]==='sandler'?'Tap for a good response':'Tap to see the plain version')})]);
+    b.addEventListener('click',function(){var open=b.classList.toggle('open');b.setAttribute('aria-expanded',String(open));b.lastChild.textContent=open?('“'+c[2]+'”'):(c[0]==='sandler'?'Tap for a good response':'Tap to see the plain version');b.lastChild.className=open?'':'muted';});
     grid.appendChild(b);});
   f.appendChild(grid);
   f.appendChild(el('section',{class:'card'},[el('h3',{text:'Practise with a partner'}),
-    el('p',{class:'muted',text:'One person plays the client, using the "when they hesitate" lines from a guide\'s rep notes. The other runs the five beats. Swap after each problem. The client wins if they hear any word they wouldn\'t use themselves.'})]));
+    el('p',{class:'muted',text:'One person plays the client, using the "when they hesitate" lines from a guide\'s rep notes. The other runs the seven steps, from the up-front contract to the post-sell. Swap after each problem. The client wins if they hear any word they wouldn\'t use themselves.'})]));
   f.appendChild(el('div',{class:'row'},[el('a',{class:'btn',href:'#quiz',text:'Next: take the quiz'})]));
   return f;
 }

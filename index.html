@@ -91,6 +91,9 @@ details p{margin-top:8px;color:var(--muted)}
 .rep .tag{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
 .rep ul{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:4px}
 .rep q{font-style:italic}
+.rep ol.sscript{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px}
+.rep ol.sscript ul{margin-top:4px}
+.rep .lvl{font-size:.82rem;opacity:.85}
 .rep details.track{border-top:1px solid var(--rep-line);padding-top:8px}
 .rep details.track summary{cursor:pointer}
 .rep details.track .who{font-size:.8rem;opacity:.8;margin-left:6px}
@@ -339,6 +342,7 @@ bld: {
   cannot:['Cure the disease','Protect a whole woods of beech','Bring back a canopy that is mostly gone',"Last for good; treatment needs repeating"],
   faq:[["Is there a cure?","No. Treatments hold back the symptoms on individual trees. Research is moving quickly, and the options are improving."],["How long does a treatment last?","Research and early experience suggest two years or more. We check each spring and re-treat when symptoms return."],["Can I see the worms?","No, they're microscopic. The dark stripes between the veins are the sign."],["Should I cut down my beech now?","Not if it's healthy enough to treat and you want to keep it. A dead or badly declining beech near the house or walks should be checked for safety."],["Should I report it?","Maryland asks people to report suspected cases to the Maryland Department of Agriculture's forest health program."]],
   objections:[],
+  script:null,
   sources:[['University of Maryland Extension, Beech Leaf Disease','https://extension.umd.edu/resource/beech-leaf-disease'],['Maryland Department of Agriculture (June 2025)','https://news.maryland.gov/mda/press-release/2025/06/09/worsening-conditions-of-beech-leaf-disease-confirmed-throughout-the-state/'],['Penn State Extension, Guide to Beech Leaf Disease','https://extension.psu.edu/guide-to-beech-leaf-disease-for-the-public'],['National Park Service, Treating Beech Leaf Disease','https://www.nps.gov/articles/000/treating-beech-leaf-disease.htm']]
 },
 
@@ -367,6 +371,7 @@ construction: {
   cannot:['Undo roots that were cut','Save a tree when the work runs right through its roots','Make up for a fence that was taken down','Show quick results on a tree that is already damaged'],
   faq:[["How far out do the roots go?","Usually well past the branch tips. A common rule of thumb protects at least one foot out from the trunk for every inch of trunk width."],["The tree looks fine after the work. Is it OK?","Maybe. Construction damage often takes a year or more to show. Having it checked now lets us help while we still can."],["Can't the builder just work carefully?","Care helps, but one truck parked under a tree packs the soil. A fence that stays up is the most reliable protection."],["Is a tree really worth all this?","A mature tree takes decades to replace and adds shade and value. Protecting it usually costs far less than removing a dead tree later."],["What if the damage is already done?","We can loosen packed soil, improve the root zone and support the tree, and we'll be honest about its chances."]],
   objections:[],
+  script:null,
   sources:[['Purdue Extension (FNR-463)','https://www.extension.purdue.edu/extmedia/fnr/fnr-463-w.pdf'],['UC IPM, Protecting Trees During Construction','https://ipm.ucanr.edu/home-and-landscape/protecting-trees-during-construction/'],['National Park Service, Protecting Historic Trees During Construction','https://home.nps.gov/articles/000/preservation-matters-landscape-maintenance-protecting-historic-trees-during-construction.htm'],['ISA, Treatment of Trees Damaged by Construction','https://www.treesaregood.org/Portals/0/TreesAreGood_Treatment%20of%20Trees%20Damaged%20by%20Construction_0721.pdf']]
 },
 
@@ -396,6 +401,7 @@ crz: {
   cannot:['Undo severe root loss','Show results overnight','Keep soil loose if heavy traffic continues','Save a tree that is already dying'],
   faq:[["Does this damage the roots?","No. Compressed air blows the soil apart and leaves the roots in place, and we stay clear of the big roots near the trunk."],["When is the best time to do it?","Late fall, after the leaves drop, is ideal: the tree is resting and the roots can grow into the loosened soil. Early spring, before the buds open, also works well. We avoid the heat of midsummer and frozen ground."],["Will my lawn be torn up?","The area under the tree is disturbed and is usually finished with mulch rather than grass. Trees and lawns compete for water, and mulch is far better for the tree."],["How soon will I see a difference?","Usually over one to three growing seasons: better leaf color, fuller growth and less dieback."],["Can't I just fertilize?","Fertilizer doesn't help roots that can't breathe. Loosening the soil comes first."],["Is this the same as soil care?","They work together. Restoration is a bigger fix for packed soil; soil care keeps the soil healthy year after year."],["Will my yard be a mess?","The air spade throws loose soil around the work area while it runs. We blend it back in, mulch over it and clean up before we leave."]],
   objections:[],
+  script:null,
   sources:[['National Park Service, Relieving Compaction Around Tree Roots','https://home.nps.gov/articles/000/relieving-compaction-around-tree-roots.htm'],['University of Maryland Extension (compacted soil)','https://extension.umd.edu/resource/problems-caused-compacted-soil'],['Texas A&M Forest Service, Vertical Mulching','https://tfsweb.tamu.edu/?p=5413'],['Arboriculture & Urban Forestry 49(4), soil decompaction study','https://auf.isa-arbor.com/content/isa/49/4/179.full.pdf']]
 },
 
@@ -424,6 +430,7 @@ tgr: {
   cannot:['Stop a tree growing altogether','Replace pruning','Rescue a tree in steep decline','Work the same way on every kind of tree'],
   faq:[["Is it safe for my tree?","It's applied at the label dose for the tree's kind and size, and we check first that the tree is a good candidate."],["When will I see a change?","Leaves often turn greener within about two months. Shorter shoots show over the next growing season."],["How long does it last?","About three years. Then we look at whether to treat again."],["Does it go on the leaves?","No. It goes into the soil right at the base of the trunk."],["Can every tree be treated?","No. Trees in poor health, and fruit or nut trees you harvest, aren't good candidates."]],
   objections:[],
+  script:null,
   sources:[['Purdue Extension, Growth Retardants: A Promising Tool for Managing Urban Trees (FNR-252-W)','https://www.extension.purdue.edu/extmedia/FNR/FNR-252-W.pdf'],['Forests 11(3), Paclobutrazol to Mitigate Environmental Stress of Urban Street Trees','https://www.mdpi.com/1999-4907/11/3/355']]
 },
 
@@ -453,6 +460,7 @@ mosquito: {
   cannot:['Make the yard mosquito-free','Stop mosquitoes flying in from next door','Work well without clearing standing water','Last all season from one treatment'],
   faq:[["Will I have no mosquitoes at all?","No treatment can promise that. The aim is far fewer bites, so you can enjoy the yard."],["Why do you keep talking about water?","Because that's where they breed. A bottle cap of water can produce biting mosquitoes in about a week, and most of the ones biting you hatched nearby."],["What do you spray?","Plant-oil products, such as cedar and peppermint oil, in a group the EPA treats as minimum risk. We mist them onto the shady plants where mosquitoes rest."],["Does it cover ticks too?","Yes. Safe-Shield is an organic mosquito and tick program."],["What can I do myself?","Empty anything that holds water every week, keep gutters clear, change bird bath water every few days, and use a natural larvicide in water you can't empty."],["How do I pay?","The mosquito program is paid in advance for the season."]],
   objections:[],
+  script:null,
   sources:[['Virginia Cooperative Extension, Mosquitos and their Control (ENTO-202NP)','https://pubs.ext.vt.edu/ENTO/ENTO-202/ENTO-202.html'],['University of Maryland Extension, Controlling Mosquitoes','https://extension.umd.edu/resource/controlling-mosquitoes'],['Maryland Department of Agriculture, Asian Tiger Mosquito','https://mda.maryland.gov/plants-pests/Pages/asian_tiger_mosquito_md.aspx'],['UW-Madison Extension, Making Informed Mosquito Control Decisions','https://hort.extension.wisc.edu/articles/making-informed-mosquito-control-decisions/']]
 },
 
@@ -481,6 +489,7 @@ lacebug: {
   cannot:['Turn speckled leaves green again','Keep them away for good from shrubs in full sun','Work as well once damage has built up in late summer',"Make up for a spot that's too hot and sunny for the plant"],
   faq:[["Will the speckled leaves recover?","No. Those leaves stay pale until the plant replaces them. The goal is to keep the new ones clean."],["Why can't you just spray it now?","For much of the year many of them are eggs tucked inside the leaves. Treating when the young hatch in spring works far better."],["Is it the same as spider mites?","They look alike from the top. Lace bugs leave black spots under the leaf; mites leave fine webbing."],["Should I move my azaleas?","Azaleas in shade rarely have lace bug trouble. For a badly sited plant, moving it or adding shade can help more than any spray."]],
   objections:[],
+  script:null,
   sources:[['University of Maryland Extension, Lace Bugs on Trees and Shrubs','https://extension.umd.edu/resource/lace-bugs-trees-and-shrubs'],['Ohio State University Extension (HYG-2150)','https://ohioline.osu.edu/factsheet/HYG-2150-10'],['University of Kentucky Entomology (ENTFACT-470)','https://entomology.mgcafe.uky.edu/ef470']]
 },
 
@@ -509,6 +518,7 @@ mites: {
   cannot:['Regrow needles on bare inner twigs','Prevent mites for good in hot, dry spots','Always finish in one visit; eggs often need a follow-up','Fix damage caused by drought or heat alone'],
   faq:[["I can't see any bugs. How do you know?","Mites are tiny. Tap a branch over white paper and you'll see little dots crawl. That's how we check."],["Will bug spray from the store work?","Often not. Many insect sprays don't touch mites and kill the good bugs that eat them, so the mites come back worse."],["Why do you need to come back?","Most mite treatments don't kill the eggs. A second treatment catches the ones that hatch afterward."],["Will the brown needles turn green?","No. Damaged needles stay brown, and bare inner twigs on many evergreens don't regrow. That's why catching it early matters."],["Can I hose them off?","On small plants, a strong spray of water knocks them back and helps. It won't fix a big outbreak on its own."]],
   objections:[],
+  script:null,
   sources:[['Penn State Extension, Spruce Spider Mite','https://extension.psu.edu/spruce-spider-mite'],['Penn State Extension, Twospotted Spider Mite','https://extension.psu.edu/twospotted-spider-mite'],['Virginia Cooperative Extension (444-235)','https://pubs.ext.vt.edu/444/444-235/444-235.html'],['University of Kentucky Entomology (ENTFACT-438)','https://entomology.mgcafe.uky.edu/ef438']]
 },
 
@@ -537,6 +547,7 @@ bagworm: {
   cannot:['Regrow needles that are already gone','Reach caterpillars once the bags are sealed in late summer','Stop new ones drifting in from neighbors','Save a plant that has been stripped bare'],
   faq:[["Can I just pull them off?","Yes, and from fall to May it's one of the best things you can do. Drop them in soapy water or a sealed bag in the trash; don't leave them on the ground."],["Why not spray them now?","In late summer and fall the caterpillars are sealed inside their bags, so sprays can't reach them. Treating the tiny ones in June works far better."],["Will my arborvitae grow back?","Light damage fills in with new growth, but evergreens don't regrow lost needles. Bare branches stay bare."],["Are they dangerous?","No. They don't bite or sting. They're just very hungry."]],
   objections:[],
+  script:null,
   sources:[['Virginia Cooperative Extension, Bagworms in Virginia','https://pubs.ext.vt.edu/2808/2808-1008/2808-1008.html'],['University of Maryland Extension, Bagworms on Trees and Shrubs','https://extension.umd.edu/resource/bagworms-trees-and-shrubs'],['University of Kentucky Entomology (EF440)','https://entomology.mgcafe.uky.edu/ef440']]
 },
 
@@ -565,6 +576,7 @@ jbeetle: {
   cannot:['Keep beetles out of the neighborhood','Stop new beetles flying in from lawns nearby',"Undo this year's damage",'Make one summer spray last all season'],
   faq:[["Should I put up beetle traps?","Extension services advise against it near your plants. The scent pulls in far more beetles than the trap catches."],["Will they kill my tree?","Rarely. Healthy established trees usually recover. Young trees and plants hit hard year after year are the ones at risk."],["Why can't you treat it now?","Once beetles are feeding, the longer-lasting treatments don't work well and sprays last only days. The best protection goes on in late spring."],["Are the grubs in my lawn the same bug?","Yes. The grubs are the young. They're a lawn problem, separate from the leaf damage. We don't treat lawns, so that one is for your lawn-care provider."],["What can I do myself?","Knock or pick beetles into soapy water in the cool of the morning. Netting works on small plants."]],
   objections:[],
+  script:null,
   sources:[['University of Maryland Extension, Japanese Beetles on Trees, Shrubs, and Flowers','https://extension.umd.edu/resource/japanese-beetles-trees-and-shrubs'],['Virginia Cooperative Extension (2902-1101)','https://www.pubs.ext.vt.edu/2902/2902-1101/2902-1101.html'],['Purdue Extension (E-75)','https://www.extension.entm.purdue.edu/publications/E-75/E-75.html']]
 },
 
@@ -593,6 +605,7 @@ anthracnose: {
   cannot:['Fix leaves that are already blotched','Control the weather that drives it','Make spraying a big shade tree worthwhile, in most cases','Prevent it for good; wet springs bring it back'],
   faq:[["Is my sycamore dying?","Almost certainly not. Sycamores get this most springs and grow new leaves by summer."],["Can you spray it now?","Not usefully. Protection works only on new leaves as they open in spring. Summer sprays don't fix this year's spots."],["Can it spread to my other trees?","Each kind of tree has its own anthracnose. The fungus on your sycamore won't infect your dogwood."],["What can I do myself?","Rake up and remove fallen leaves, water in dry spells, and keep mulch around the base. For dogwoods, have dead twigs pruned out."],["Is it the same as frost damage?","It can look very similar on new shoots. An arborist can tell them apart."]],
   objections:[],
+  script:null,
   sources:[['University of Maryland Extension, Anthracnose Diseases of Shade Trees','https://extension.umd.edu/resource/anthracnose-diseases-shade-trees'],['University of Maryland Extension, Dogwood Anthracnose','https://extension.umd.edu/resource/dogwood-anthracnose'],['Penn State Extension, Anthracnose on Shade Trees','https://extension.psu.edu/anthracnose-on-shade-trees'],['Virginia Cooperative Extension (450-604)','https://pubs.ext.vt.edu/450/450-604/450-604.html']]
 },
 
@@ -622,6 +635,7 @@ ornamental: {
   cannot:['Undo years of shearing in one visit','Keep a plant far smaller than it wants to grow','Bring back a shrub that is dead inside down to the base','Make up for a plant in the wrong spot'],
   faq:[["My landscaper already trims my shrubs. Why change?","Most landscape crews use hedge shears on a mowing schedule. It's quick, but it leaves plants bare inside and cuts off flower buds. We prune by hand, plant by plant, timed to each one."],["Can I keep my landscaper for mowing and beds?","Of course. We just ask that they leave the shrubs and small trees to us, so the two approaches don't work against each other."],["Why do you prune at different times of year?","Every plant flowers and grows on its own schedule. Pruning at the right time keeps your flowers and helps the plant recover quickly."],["My shrubs are huge. Can you cut them way back?","Often, but gradually. Many shrubs come back well if we remove the oldest stems over two or three years. Some don't, and we'll tell you honestly when replacing is better."],["Do you prune my big trees too?","Ornamental pruning covers shrubs and ornamental trees up to roughly 20 feet, like Japanese maples, dogwoods, redbuds and crape myrtles. Larger trees are handled by our tree crews."],["Do I need a Plant Health Care program?","No. You can book ornamental pruning on its own or add it to your program. Added to a program, the same team that looks after your plants' health also shapes them."],["Is it done during my inspection visits?","No. Pruning gets its own visits, with a team of one to three technicians, so there's time to do it properly."],["What happens to the clippings?","We haul away all the debris and do a full clean-up of beds, walks and drives before we leave."]],
   objections:[],
+  script:null,
   sources:[['UNH Extension (pruning shrubs)','https://extension.unh.edu/sites/default/files/migrated_unmanaged_files/Resource000593_Rep615.pdf'],['Wisconsin Extension (pruning deciduous shrubs)','https://hort.extension.wisc.edu/articles/pruning-deciduous-shrubs/'],['University of Missouri Extension (G6870)','https://extension.missouri.edu/p/G6870'],['Penn State Extension (pruning flowering shrubs)','https://extension.psu.edu/pruning-flowering-shrubs'],['Clemson HGIC (crape myrtle pruning)','https://hgic.clemson.edu/factsheet/crape-myrtle-pruning/']]
 },
 winterprune: {
@@ -649,6 +663,7 @@ winterprune: {
   cannot:['Make a tree storm-proof','Undo years of topping in one visit','Safely turn a large tree into a small one','Fix a tree whose trunk or roots are failing'],
   faq:[["Isn't spring the time to prune?","For most trees, winter is better: the tree is resting, we can see its structure, and the cuts start closing once spring growth begins. Spring-flowering plants are the exception. We prune those after they bloom."],["Does pruning in the cold hurt the tree?","No. Trees are built to rest through winter, and dormant pruning is one of the gentlest times to do it."],["Why is my maple dripping sap after pruning?","Some trees, like maples and birches, run sap in late winter. It looks alarming but doesn't harm the tree, and it stops once the leaves come out."],["Can you just top the tree to make it smaller?","We don't top trees. Topping leaves stubs that decay and sprout weak shoots that break easily. If a tree needs to be smaller, we reduce it with proper cuts that keep its natural shape."],["How often should trees be pruned?","It depends on the tree, but most do well with a visit every few years. Young trees benefit from light shaping more often."]],
   objections:[],
+  script:null,
   sources:[['Illinois Extension (dormant-season pruning)','https://extension.illinois.edu/news-releases/trim-trees-shrubs-dormant-season-stronger-healthier-plants'],['University of Minnesota Extension (pruning trees and shrubs)','https://extension.umn.edu/planting-and-growing-guides/pruning-trees-and-shrubs'],['Penn State Extension (pruning landscape trees)','https://extension.psu.edu/pruning-landscape-trees'],['Maryland DNR (pruning and topping)','https://dnr.maryland.gov/forests/Documents/treeexpert/Ch4_Pruning.pdf']]
 },
 winterprotect: {
@@ -676,6 +691,7 @@ winterprotect: {
   cannot:['Guarantee no winter burn','Make up for dry soil going into winter','Reach pests that winter in the soil or leaf litter','Be used on every plant, such as blue spruce'],
   faq:[["What does an anti-desiccant actually do?","It's a light, clear coating that slows water loss from the leaves. Think of it as lip balm for evergreens in winter wind."],["Will it stop my boxwoods from browning?","It lowers the risk, but nothing guarantees it. It works best with deep watering before the ground freezes and a good layer of mulch."],["Why spray oil in winter when I don't see any bugs?","Because the pests are there, just resting: scale, adelgids and eggs tucked on twigs and bark. In winter they sit still and are exposed, so the oil can reach them."],["Can you spray when it's cold?","We spray only on dry days that stay above freezing, so the spray works and dries properly. If the weather doesn't cooperate, we reschedule."],["Will the oil hurt my plants?","Not when it's used on the right plants at the right time. A few plants, like blue spruce, are sensitive, and we skip or treat them differently."],["Should I still water in winter?","Yes. Water deeply in late fall before the ground freezes, and again during dry, mild spells."],["Is this part of my Plant Health Care program?","It can be. Winter protection can be added to your Plant Health Care program, or booked on its own."],["Will you look at my trees while you're here?","Yes. One of the winter protection visits includes a walk-through of your property, so we can point out anything worth pruning while the leaves are off."]],
   objections:[],
+  script:null,
   sources:[['Rutgers (anti-transpirants)','https://plant-pest-advisory.rutgers.edu/primer-on-anti-transpirant-applications'],['Nebraska Extension (anti-transpirants)','https://water.unl.edu/article/lawns-gardens-landscapes/anti-transpirants-help-prevent-winter-drying-damage'],['UMD Maryland Grows (winter burn)','https://marylandgrows.umd.edu/tag/winterburn/'],['Penn State Extension (winter burn)','https://extension.psu.edu/preventing-winter-burn-on-evergreen-landscape-plants'],['Kansas State (dormant oils)','https://www.k-state.edu/news/kansasbugs/articles/2016/12/dormant-oils.html'],['Michigan State (dormant oils)','https://www.canr.msu.edu/news/using_dormant_oils_on_christmas_trees']]
 },
 bls: {
@@ -702,6 +718,7 @@ bls: {
   cannot:['Cure the disease or remove the germ','Stop it showing up in nearby trees','Bring back branches that have already died',"Work in one visit. It's ongoing care"],
   faq:[["If it can't be cured, why spend anything on it?","The tree is worth more standing. Care keeps its shade, beauty and value for longer, keeps it safe, and puts you in control of when and how it's replaced, instead of reacting to a dead tree or a fallen limb."],["Should I just take it down now?","Not unless it's a hazard. University research says leaving an infected tree in place and caring for it is a reasonable choice. Taking it down early doesn't appear to protect the trees around it."],["Can you spray for the bugs that spread it?","Researchers have found that spraying for the bugs is costly and generally doesn't work for this disease, so we don't recommend it. Your money goes further keeping the tree strong."],["Will my other trees get it?","They can, especially other red oaks. We'll look at what else is on your property and tell you which trees to watch."],["Is the ivy on my trees part of the problem?","It can be. English ivy can carry the germ without showing it, and it adds weight to the tree. It's also a prohibited plant in Maryland. Clearing it off trunks is a good idea."]],
   objections:[],
+  script:null,
   sources:[['University of Maryland Extension','https://extension.umd.edu/resource/bacterial-leaf-scorch-trees'],['Mississippi State University Extension (Pub. 3665)','https://extension.msstate.edu/sites/default/files/publications/P3665_web.pdf'],['University of Kentucky (PPFS-OR-W-12)','https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/ppfs-or-w-12.pdf'],['University of Delaware','https://udel.edu/content/dam/udelImages/canr/pdfs/extension/factsheets/Bacterial-Leaf-Scorch.pdf']]
 },
 
@@ -729,6 +746,7 @@ eab: {
   cannot:['Save a tree that has already lost about half its top','Protect the tree if treatments are skipped','Get rid of the beetle from the area','Bring back branches that have already died'],
   faq:[["Is it worth protecting, or should I just take it down?","If the tree is healthy and you value it, protecting it is usually the better choice. It keeps a mature shade tree, and you avoid removing a large tree that will turn brittle once it dies. If it's already badly thinned, we'll recommend removal."],["How long do I have to keep treating it?","For as long as the beetle is in the area, on a two-to-three-year cycle. Researchers expect beetle numbers to drop once most untreated ash are gone, but no one can promise when."],["My ash looks fine. Why treat now?","Because treatment only works on healthy trees. By the time an infestation is easy to see, the tree may be past saving."],["Can I move the wood or use it for firewood?","Please don't move ash wood or firewood off the property. That's how the beetle spreads to new areas."],["Is the treatment safe for bees?","We treat after the ash finishes flowering and put the treatment inside the tree, not on the leaves or flowers around it."]],
   objections:[],
+  script:null,
   sources:[['University of Maryland Extension','https://extension.umd.edu/resource/emerald-ash-borer'],['Maryland Department of Natural Resources','https://dnr.maryland.gov/forests/Pages/ForestHealth/Emerald-Ash-Borer-and-Homeowners.aspx'],['Herms et al., Insecticide Options for Protecting Ash Trees from EAB (2019)','https://agsci.colostate.edu/agbio/wp-content/uploads/sites/127/2026/08/Herms-et-al-2019.pdf'],['Virginia Cooperative Extension, Pest Management Guide 456-018','https://pubs.ext.vt.edu/456/456-018/456-018.html']]
 },
 
@@ -758,6 +776,7 @@ boxwood: {
   cannot:['Cure a plant that already has blight','Clear blight from the soil quickly; it lasts years','Save plants with dieback by pruning alone',"Make any boxwood fully immune"],
   faq:[["Can't I just cut out the brown parts?","For dieback, pruning alone doesn't solve it. For blight, cutting while plants are wet can spread it. Find out which problem it is first."],["Why remove plants? Can't you spray them?","Sprays protect healthy leaves; they can't cure infected ones. Removing sick plants protects the rest of your boxwood."],["Can I replant boxwood in the same spot?","Not a blight-prone variety, because the fungus stays in the soil for years. Blight-resistant boxwood or a different shrub is the safer choice."],["Can I compost the clippings?","No. Bag blighted plants and leaves for the landfill. Don't put them out for brush pickup either."],["Does holiday boxwood greenery matter?","It can bring blight in. Keep it away from your garden boxwood and bag it for the trash when you're done."]],
   objections:[],
+  script:null,
   sources:[['Virginia Cooperative Extension, Boxwood Blight BMPs (PPWS-29NP)','https://www.pubs.ext.vt.edu/PPWS/PPWS-29/PPWS-29.html'],['University of Maryland Extension, Boxwood Blight','https://extension.umd.edu/resource/boxwood-blight'],['University of Maryland Extension, Boxwood: Common Problems','https://extension.umd.edu/resource/boxwood-identify-and-manage-common-problems'],['UMass Extension, Boxwood Leafminer','https://www.umass.edu/agriculture-food-environment/landscape/fact-sheets/boxwood-leafminer'],['Penn State Extension, Boxwood Leafminer','https://extension.psu.edu/boxwood-leafminer']]
 },
 
@@ -785,6 +804,7 @@ hwa: {
   cannot:['Save a tree that has lost about half its needles',"Show results overnight; some treatments take months",'Keep the insect from coming back for good','Remove the old white wool, which can linger'],
   faq:[["The white stuff is still there after treatment. Did it work?","Probably. The wool can stay on long after the insects die. We judge success by clean new growth."],["How long does protection last?","Often several years from one soil treatment. Faster-acting options are shorter-lived and may need repeating every year or two."],["Can I just spray it off?","Oil sprays work only at certain times of year, need full coverage to the top of the tree, and have no lasting effect. They're useful on small trees, not a long-term fix for big ones."],["Should I fertilize it to help it fight back?","No. Extra feeding actually helps the insect. Water in dry spells instead."],["Is it safe near my stream or well?","We choose methods that keep treatment out of the soil near water."]],
   objections:[],
+  script:null,
   sources:[['University of Maryland Extension','https://extension.umd.edu/resource/hemlock-woolly-adelgid-trees'],['Virginia Cooperative Extension (3006-1451)','https://www.pubs.ext.vt.edu/3006/3006-1451/3006-1451.html'],['Penn State Extension','https://extension.psu.edu/integrated-approach-to-hemlock-woolly-adelgid-mitigation'],['Cornell NYS Hemlock Initiative','https://blogs.cornell.edu/nyshemlockinitiative/hwa-management/hwa-treatment-options']]
 },
 
@@ -813,6 +833,7 @@ slf: {
   cannot:['Rid your yard or neighborhood of lanternfly','Keep them from flying in from next door','Kill the egg masses with a spray','Last all season from a single visit'],
   faq:[["Will it kill my trees?","It hasn't been shown to kill established yard trees. It does stress them, especially year after year. Grapevines and young black walnut can be killed."],["Can you just spray the whole yard?","That costs a lot, and new lanternflies move in within weeks. Treating the few trees they favor is far better value."],["What about sticky tape around the trunk?","Sticky bands catch birds, bats and other wildlife. Circle traps that funnel the bugs into a bag work without that risk."],["What can I do myself?","Scrape egg masses you can reach from November to early April, pull tree of heaven seedlings, and check your car and outdoor items before traveling so you don't carry them somewhere new."],["Is the black mold hurting my plants?","It's mostly cosmetic, but heavy mold blocks light to the leaves underneath. It fades once the drips stop."]],
   objections:[],
+  script:null,
   sources:[['Virginia Cooperative Extension (ENTO-344)','https://pubs.ext.vt.edu/ENTO/ENTO-344/ENTO-344.html'],['Penn State Extension, SLF for Landscape Professionals','https://extension.psu.edu/spotted-lanternfly-management-for-landscape-professionals'],['University of Maryland Extension','https://extension.umd.edu/resource/spotted-lanternfly-home-gardens']]
 },
 
@@ -841,6 +862,7 @@ scale: {
   cannot:['Work at any time of year; timing matters','Bring back branches that have died','Make the bumps vanish overnight; dead scales can stay put',"Protect plants from scale for good"],
   faq:[["Can I just scrape them off?","For a small patch, yes. Rubbing them off or pruning infested twigs helps. Bigger infestations need a timed treatment."],["Why can't you treat it today?","Most of the year the insects are under a shell that protects them. Treating at the right moment works far better than treating now."],["Is the black mold hurting the plant?","The mold itself is mostly cosmetic, but a heavy coat shades the leaves. It fades once the scale is under control."],["Will fertilizer help it recover?","Not usually. Extra nitrogen pushes soft growth that scale loves. Good watering helps more."],["Should I just replace it?","Sometimes. If it's a small, inexpensive shrub that's heavily infested, replacing it can be the better value. We'll tell you honestly."]],
   objections:[],
+  script:null,
   sources:[['University of Maryland Extension, Introduction to Scale Insects','https://www.extension.umd.edu/resource/introduction-scale-insects'],['Rutgers Nursery IPM, Armored Scales','https://sites.rutgers.edu/nursery-ipm/armored-scales/'],['Purdue Extension (E-29)','https://www.extension.entm.purdue.edu/publications/E-29/E-29.pdf'],['University of Minnesota Extension','https://extension.umn.edu/yard-and-garden-insects/scale-insects']]
 },
 
@@ -869,6 +891,7 @@ soil: {
   cannot:['Undo severe root damage','Show results overnight','Replace watering in a drought','Save roots that have been paved over'],
   faq:[["Isn't fertilizer enough?","Not on its own. Most yard trees are held back by packed soil, poor mulching or buried trunks, not a lack of fertilizer. We fix those first and feed only what a soil test says the tree needs."],["How much mulch should there be?","Two to three inches, spread wide, and pulled back from the trunk. Never piled up against the bark."],["Why does the base of the trunk need to show?","The flare is where trunk turns into roots. Buried bark stays wet and can rot, and buried roots can wrap around the trunk and choke it."],["We're adding a patio. What should we do?","Talk to us before work starts. Keeping equipment and digging out of the root zone is far cheaper than trying to save a tree afterwards."],["My landscaper piles mulch high. Is that a problem?","Yes. Ask them to pull it back to a flat layer, two to three inches deep, clear of the trunk."]],
   objections:[],
+  script:null,
   sources:[['UMD Extension (compacted soil)','https://extension.umd.edu/resource/problems-caused-compacted-soil'],['UMD Extension (excess mulch)','https://extension.umd.edu/resource/excess-mulch-problems'],['UMD Maryland Grows (root flare)','https://marylandgrows.umd.edu/2024/01/12/free-the-flare-maintain-visible-root-flare-for-tree-health/'],['Penn State Extension (mulching)','https://extension.psu.edu/mulching-landscape-trees'],['ISA (construction damage)','https://www.treesaregood.org/Portals/0/TreesAreGood_Treatment%20of%20Trees%20Damaged%20by%20Construction_0721.pdf']]
 }
 };
@@ -887,10 +910,26 @@ function home(){
     '<div class="guides"><a class="guide feature" href="#program">'+ART.program+'<div><h3>What is a Plant Health Care program?</h3><span>Regular check-ups that catch problems early. Start here.</span></div></a>'+'<a class="guide" href="#cpp">'+ART.program+'<div><h3>Canopy Protection Program</h3><span>Our most complete care: every tree and shrub, checked all season.</span></div></a>'+ORDER.map(function(k){var g=G[k];return '<a class="guide" href="#'+k+'">'+ART[g.art]+'<div><h3>'+g.name+'</h3><span>'+g.short+'</span></div></a>';}).join('')+'</div>'+
     '<h2 class="season-h">Pruning and seasonal care</h2><div class="guides">'+SEASON.map(function(k){var g=G[k];return '<a class="guide" href="#'+k+'">'+ART[g.art]+'<div><h3>'+g.name+'</h3><span>'+g.short+'</span></div></a>';}).join('')+'</div>'+
     '<h2 class="season-h">Root, growth and yard services</h2><div class="guides">'+SERVICES.map(function(k){var g=G[k];return '<a class="guide" href="#'+k+'">'+ART[g.art]+'<div><h3>'+g.name+'</h3><span>'+g.short+'</span></div></a>';}).join('')+'</div>'+
-    rep('how to use these','<ul><li>Send a client the guide for their problem: copy the link while you\'re on it. Each guide has its own address (for example <b>#eab</b>).</li><li>Turn on Rep notes, or add <b>-rep</b> to an address (for example <b>#eab-rep</b>), to see talk tracks, a jargon translator, honesty rules and answers to hesitation.</li><li>On a visit, hand the client your tablet at "Is this what I\'m seeing?" and let them tick the boxes themselves.</li></ul>')+
+    rep('how to use these','<ul><li><b>Run every conversation in the same seven steps:</b> bond, agree the agenda (no is an OK answer), find the pain, budget, who decides, present only to their pain, then lock in the next step. Each guide\'s rep notes end with a script, and the program page has three full model scripts.</li><li>Send a client the guide for their problem: copy the link while you\'re on it. Each guide has its own address (for example <b>#eab</b>).</li><li>Turn on Rep notes, or add <b>-rep</b> to an address (for example <b>#eab-rep</b>), to see talk tracks, a jargon translator, honesty rules and answers to hesitation.</li><li>On a visit, hand the client your tablet at "Is this what I\'m seeing?" and let them tick the boxes themselves.</li></ul>')+
     '<footer><p>All guides are written from public university extension and state agency guidance. Sources are listed on each guide.</p><p>Every tree is different. Your RTEC arborist will recommend care for your specific trees after an inspection.</p></footer>';
 }
 
+var PROGRAM_REP=null;
+function scriptHtml(s){
+  function q(x){return '<q>'+esc(x)+'</q>';}
+  var lv=['What they see','What it costs them','How they feel'];
+  return '<p>Run it in this order, closing each step before the next. Present only what fixes what they told you.</p><ol class="sscript">'+
+    '<li><b>Open (up-front contract).</b> '+q(s.ufc)+'</li>'+
+    '<li><b>Find the pain.</b><ul>'+s.pain.map(function(x,i){return '<li><span class="lvl">'+(lv[i]||'')+':</span> '+q(x)+'</li>';}).join('')+'</ul></li>'+
+    '<li><b>Budget.</b> '+q(s.budget)+'</li><li><b>Decision.</b> '+q(s.decision)+'</li>'+
+    '<li><b>Bridge to what they said.</b> '+q(s.bridge)+'</li><li><b>Honest way out.</b> '+q(s.out)+'</li>'+
+    '<li><b>Next step and lock-in.</b> '+q(s.next)+'</li></ol>'+(s.note?'<p class="tnote">'+esc(s.note)+'</p>':'');
+}
+function modelScriptsHtml(list){
+  return list.map(function(m){return '<details class="track"><summary><b>'+esc(m.title)+'</b> <span class="who">'+esc(m.who)+'</span></summary><ol class="sscript">'+
+    m.steps.map(function(st){return '<li><b>'+esc(st[0])+'.</b> '+st[1].map(function(x){return esc(x);}).join(' ')+'</li>';}).join('')+'</ol>'+
+    (m.rules&&m.rules.length?'<p class="tnote"><b>House rules:</b> '+m.rules.map(function(x){return esc(x);}).join(' ')+'</p>':'')+'</details>';}).join('');
+}
 function guide(k){
   var g=G[k],h='';
   h+='<a class="back" href="#home">← All guides</a>';
@@ -907,13 +946,14 @@ function guide(k){
      '</div><p class="verdict" id="verdict" aria-live="polite">Tick anything that matches what you see.</p></section>';
   h+='<section><h2>What happens if you wait?</h2><p>'+g.waitIntro+'</p><div class="years">'+
      g.years.map(function(y){return '<div><span class="when">'+y[0]+'</span><p>'+y[1]+'</p></div>';}).join('')+'</div><p>'+g.waitOutro+'</p>'+
-     rep('ask before you tell','<ul>'+g.ask.map(function(q){return '<li><q>'+q+'</q></li>';}).join('')+'</ul><p>Let them name the reason the plant matters. That reason is the value. Don\'t supply it for them.</p>')+'</section>';
+     rep('find the pain: ask before you tell','<ul>'+g.ask.map(function(q){return '<li><q>'+q+'</q></li>';}).join('')+'</ul><p>Work down the funnel: what they see, then what it costs them, then how they feel about it. Let them name the reason the plant matters. That reason is the value. Don\'t supply it for them.</p>')+'</section>';
   h+='<section class="card"><h2>What we do</h2><ol class="steps">'+
      g.steps.map(function(s){return '<li><div><h3>'+s[0]+'</h3><p>'+s[1]+'</p></div></li>';}).join('')+'</ol>'+
      rep('keep it honest','<ul>'+li(g.honest)+'</ul>')+'</section>';
+  if(g.script) h+='<section>'+rep('run the conversation (script)',scriptHtml(g.script))+'</section>';
   h+='<section><h2>What to expect</h2><div class="expect"><div class="card"><h3>What care can do</h3><ul>'+li(g.can)+'</ul></div><div class="card"><h3>What it can\'t do</h3><ul>'+li(g.cannot)+'</ul></div></div></section>';
   h+='<section><h2>Common questions</h2>'+g.faq.map(function(f){return '<details><summary>'+f[0]+'</summary><p>'+f[1]+'</p></details>';}).join('')+
-     rep('when they hesitate','<ul>'+g.objections.map(function(o){return '<li><b>'+o[0]+'</b> <q>'+o[1]+'</q>'+(o[2]?' '+o[2]:'')+'</li>';}).join('')+'</ul>')+'</section>';
+     rep('when they hesitate','<p>Most hesitation means a step was skipped: no pain found, no budget talk, no decision-maker, or no agreed agenda. Soften, ask why, answer honestly, then go back to the missing step.</p><ul>'+g.objections.map(function(o){return '<li><b>'+o[0]+'</b> <q>'+o[1]+'</q>'+(o[2]?' '+o[2]:'')+'</li>';}).join('')+'</ul>')+'</section>';
   h+='<footer><p>Based on public guidance: '+g.sources.map(function(s){return '<a href="'+esc(s[1])+'" target="_blank" rel="noopener">'+s[0]+'</a>';}).join(', ')+'.</p><p>Every tree is different. Your RTEC arborist will recommend care for your specific trees after an inspection.</p></footer>';
   return h;
 }
@@ -973,6 +1013,7 @@ function program(){
      rep('keep it honest','<ul>'+li(['Never promise a tree will live, or that a pest won\'t arrive. A program lowers risk; it doesn\'t remove it.','Sell the communication: clients hear from us before each visit and get a note on what we found and did. Make sure their email and mobile are right in SingleOps so they actually get them.','Don\'t say "organic" or "completely safe". Say we follow every label and state rule and can tell them exactly what was applied and when.','Extra work is always quoted first. Never add it to a visit without a yes.'])+'</ul>')+
      '</section>';
 
+  if(PROGRAM_REP) h+='<section>'+rep('model scripts: the seven-step order','<p>Bond, up-front contract, pain, budget, decision, fulfilment, post-sell. Close each step before the next. Open a script to see the lines.</p>'+modelScriptsHtml(PROGRAM_REP.scripts))+'</section>';
   h+='<section><h2>Paying for it</h2><div class="pay">'+
      [['Pay as you go','A card on file is charged after each visit.'],['Invoice','We send an invoice after each visit.'],['Prepay and save','Pay for the season in advance and save 5% when paid by February 28.']].map(function(p){return '<div class="card"><h3>'+p[0]+'</h3><p>'+p[1]+'</p></div>';}).join('')+
      '</div>'+
@@ -1041,10 +1082,10 @@ function cpp(){
   h+='<section><h2>How it compares</h2><div class="tablewrap"><table class="cmp-table"><thead><tr><th>Program</th><th>What we watch</th><th>Visits</th><th>Best for</th></tr></thead><tbody>'+
      c.compare.map(function(x,i){return '<tr'+(i===2?' class="hl"':'')+'><td><b>'+x[0]+'</b></td><td>'+x[1]+'</td><td>'+x[2]+'</td><td>'+x[3]+'</td></tr>';}).join('')+'</tbody></table></div></section>';
   h+='<section><h2>A season with us</h2><div class="seasons">'+c.seasons.map(function(s){return '<div><span class="when">'+s[0]+'</span><p>'+s[1]+'</p></div>';}).join('')+'</div></section>';
-  if(r) h+='<section>'+rep('talk tracks: moving a client up to the full program','<p>Each track follows the same order: open with an up-front contract, find the pain with questions, bridge only to what they told you, give a real way out, then agree the next step.</p>'+
+  if(r) h+='<section>'+rep('talk tracks: moving a client up to the full program','<p>Each track follows the seven-step order: open with an up-front contract, find the pain, check budget and who decides, bridge only to what they told you, give a real way out, then lock in the next step.</p>'+
      r.tracks.map(function(t){return '<details class="track"><summary><b>'+esc(t.title)+'</b> <span class="who">'+esc(t.who)+'</span></summary>'+
        '<p><b>When:</b> '+esc(t.when)+'</p><p><b>Open:</b> <q>'+esc(t.ufc)+'</q></p><p><b>Find the pain:</b></p><ul>'+t.pain.map(function(q){return '<li><q>'+esc(q)+'</q></li>';}).join('')+'</ul>'+
-       '<p><b>Bridge:</b> <q>'+esc(t.bridge)+'</q></p><p><b>Real way out:</b> <q>'+esc(t.neg)+'</q></p><p><b>Next step:</b> <q>'+esc(t.close)+'</q></p>'+
+       (t.budget?'<p><b>Budget:</b> <q>'+esc(t.budget)+'</q></p>':'')+(t.decision?'<p><b>Decision:</b> <q>'+esc(t.decision)+'</q></p>':'')+'<p><b>Bridge:</b> <q>'+esc(t.bridge)+'</q></p><p><b>Real way out:</b> <q>'+esc(t.neg)+'</q></p><p><b>Next step:</b> <q>'+esc(t.close)+'</q></p>'+
        (t.note?'<p class="tnote">'+esc(t.note)+'</p>':'')+'</details>';}).join('')+
      '<p><b>Lock it in:</b> <q>'+esc(r.postsell)+'</q></p>')+'</section>';
   h+='<section><h2>Add to it</h2><div class="options">'+c.addons.map(function(o){return '<div class="card"><h3>'+o[0]+'</h3><p>'+o[1]+(o[2]?' <a href="'+o[2]+'">How it works</a>':'')+'</p></div>';}).join('')+'</div></section>';
