@@ -91,6 +91,12 @@ details p{margin-top:8px;color:var(--muted)}
 .rep .tag{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
 .rep ul{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:4px}
 .rep q{font-style:italic}
+.rep details.track{border-top:1px solid var(--rep-line);padding-top:8px}
+.rep details.track summary{cursor:pointer}
+.rep details.track .who{font-size:.8rem;opacity:.8;margin-left:6px}
+.rep details.track p,.rep details.track ul{margin:6px 0}
+.rep .tnote{font-size:.88rem;opacity:.9}
+.cmp-table tr.hl td{background:var(--rep-bg)}
 body:not(.show-rep) .rep{display:none}
 .tablewrap{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:.92rem}
@@ -878,7 +884,7 @@ function rep(tag,inner){if(CLIENT_ONLY)return '';return '<div class="rep"><span 
 function home(){
   return '<div class="hero"><div><span class="eyebrow">Plain-English guides</span><h1>Tree Care Guides</h1>'+
     '<p class="lede">What\'s wrong with your tree or shrub, what happens if you wait, and what we can do about it.</p></div></div>'+
-    '<div class="guides"><a class="guide feature" href="#program">'+ART.program+'<div><h3>What is a Plant Health Care program?</h3><span>Regular check-ups that catch problems early. Start here.</span></div></a>'+ORDER.map(function(k){var g=G[k];return '<a class="guide" href="#'+k+'">'+ART[g.art]+'<div><h3>'+g.name+'</h3><span>'+g.short+'</span></div></a>';}).join('')+'</div>'+
+    '<div class="guides"><a class="guide feature" href="#program">'+ART.program+'<div><h3>What is a Plant Health Care program?</h3><span>Regular check-ups that catch problems early. Start here.</span></div></a>'+'<a class="guide" href="#cpp">'+ART.program+'<div><h3>Canopy Protection Program</h3><span>Our most complete care: every tree and shrub, checked all season.</span></div></a>'+ORDER.map(function(k){var g=G[k];return '<a class="guide" href="#'+k+'">'+ART[g.art]+'<div><h3>'+g.name+'</h3><span>'+g.short+'</span></div></a>';}).join('')+'</div>'+
     '<h2 class="season-h">Pruning and seasonal care</h2><div class="guides">'+SEASON.map(function(k){var g=G[k];return '<a class="guide" href="#'+k+'">'+ART[g.art]+'<div><h3>'+g.name+'</h3><span>'+g.short+'</span></div></a>';}).join('')+'</div>'+
     '<h2 class="season-h">Root, growth and yard services</h2><div class="guides">'+SERVICES.map(function(k){var g=G[k];return '<a class="guide" href="#'+k+'">'+ART[g.art]+'<div><h3>'+g.name+'</h3><span>'+g.short+'</span></div></a>';}).join('')+'</div>'+
     rep('how to use these','<ul><li>Send a client the guide for their problem: copy the link while you\'re on it. Each guide has its own address (for example <b>#eab</b>).</li><li>Turn on Rep notes, or add <b>-rep</b> to an address (for example <b>#eab-rep</b>), to see talk tracks, a jargon translator, honesty rules and answers to hesitation.</li><li>On a visit, hand the client your tablet at "Is this what I\'m seeing?" and let them tick the boxes themselves.</li></ul>')+
@@ -941,7 +947,7 @@ function program(){
      '</div></section>';
 
   h+='<section><h2>Program options</h2><div class="options">'+
-     [['Canopy Protection Program','Regular inspection visits through the growing season, five or more, with treatment for what we find. Can include soil care visits.','Best for: properties with several valued trees and shrubs.'],
+     [['Canopy Protection Program','Regular inspection visits through the growing season, five or more, with treatment for what we find. Can include soil care visits. <a href="#cpp">How it works</a>','Best for: properties with several valued trees and shrubs.'],
       ['Soil Care','Feeding and improving the soil so roots stay healthy. Healthy roots mean a tree that holds up better to drought, pests and disease.','Best for: stressed trees, new construction, compacted lawns.'],
       ['Targeted Program','Protection against one specific problem, like emerald ash borer on an ash or woolly adelgid on hemlocks.','Best for: one known threat to a tree you want to keep.'],
       ['Mosquito Program','Seasonal mosquito treatments so you can enjoy the yard in summer. <a href="#mosquito">How it works</a>','Paid in advance for the season.'],
@@ -1019,6 +1025,50 @@ function sheetProgram(){
     '<p class="src">Our approach follows integrated pest management, the method recommended by university extension services. Your RTEC arborist will recommend a program after walking your property with you.</p></div>';
 }
 
+var CPP={"name":"Canopy Protection Program","eyebrow":"Our most complete care","lede":"An arborist checks every tree and shrub on your property through the growing season, and acts early, while problems are still small and easy to fix.","bottom":"A Targeted Program protects chosen plants from one known threat. The Canopy Protection Program looks after the whole property: five or more inspection visits a season, treatment for what we find, and a note after every visit telling you what we saw and did.","fit":["You have several trees and shrubs you'd hate to lose","Some of them shade the house, screen a view or frame the yard","You've lost a tree or shrub before and didn't see it coming","Ash, hemlock, boxwood, beech or other plants under pest pressure in our area grow on the property","You'd rather a trained arborist kept watch than try to spot problems yourself"],"included":[["Five or more inspection visits","From spring to fall, an arborist walks the property and looks closely at every tree and shrub for insects, diseases, stress and anything that needs a closer look."],["Treatment for what we find","We act when a problem is worth acting on, with the gentlest method that will work. Anything bigger than your program covers, we explain and quote before doing it."],["Soil care, if your trees need it","Two soil care visits, on their own days, feed the soil so roots stay strong. Strong roots mean trees that hold up better to drought, pests and disease."],["A heads-up and a note every time","We let you know before each visit, and afterwards you get a note on what we found and what we did."],["A yearly review","Before your program renews, we go over the year with you and plan the next one around what we found."]],"compare":[["Targeted Program","One known problem on chosen plants, like ash borer on an ash","Timed to that one pest","One threat to a tree you want to keep"],["Soil Care","The soil and roots","Soil care visits","Stressed trees, compacted soil, new construction"],["Canopy Protection Program","Every tree and shrub on the property","Five or more inspection visits, plus soil care if needed","Properties with several valued trees and shrubs"]],"seasons":[["Spring","First inspections as leaves open. We catch early insects and leaf diseases, and protect trees at risk before pests become active."],["Summer","Mites, lace bugs, scale and heat and drought stress do the most damage now, so we keep checking through the hot months."],["Fall","Final inspections, soil care, and getting evergreens ready for winter."],["Winter","We review the year with you and plan next season around what we found."]],"addons":[["Winter Protection","Anti-desiccant sprays and a dormant oil that help evergreens through winter, plus a winter check.","#winterprotect"],["Resilience Support","A soil treatment that helps trees defend themselves against some root diseases.",""],["Ornamental Maintenance Pruning","Hand pruning of shrubs and small ornamental trees, timed to each plant.","#ornamental"],["Tree Growth Regulator","Slows top growth on trees near the house or wires, so they need less pruning.","#tgr"],["Root Zone Restoration","Loosens packed soil and adds organic matter around stressed trees.","#crz"],["Safe-Shield Mosquito and Tick","Organic seasonal treatments so you can enjoy the yard in summer. Paid in advance for the season.","#mosquito"]],"can":["Catch most problems while they're small and cheaper to fix","Treat at the right time of year, not after the damage shows","Give you someone who knows your trees year after year","Tell you plainly when a tree can't be saved, so you can plan"],"cannot":["Guarantee a tree will live","Stop new pests arriving in the area","Undo damage that's already done","Replace good watering and mulching"],"faq":[["Will you spray at every visit?","No. Every visit is an inspection. We treat only what needs it, and many visits need nothing more than a careful look."],["How many visits is it?","Five or more inspection visits through the growing season. If your program includes soil care, those visits are on separate days."],["What if you find something serious?","We tell you what we found, explain your options in plain words, and quote anything beyond your program before doing it."],["Do I need to be home?","Usually not, as long as we can reach the trees. Let us know about gates and pets."],["Can I start smaller?","Yes. A Targeted Program or Soil Care is a good start, and you can move up to the Canopy Protection Program at your yearly review."],["How do I pay?","A card on file charged after each visit, an invoice after each visit, or prepay the season and save 5% when paid by February 28."]]};
+var CPP_REP=null;
+function cpp(){
+  var c=CPP,r=CPP_REP,h='<a class="back" href="#home">← All guides</a>';
+  h+='<div class="hero"><div><span class="eyebrow">'+c.eyebrow+'</span><h1>'+c.name+'</h1><p class="lede">'+c.lede+'</p></div>'+ART.program+'</div>';
+  h+='<div class="bottom-line"><strong>The short version</strong>'+c.bottom+'</div>';
+  if(r) h+=rep('the one sentence to land','<p><q>'+esc(r.oneLine)+'</q> Lead with what they already have, then what\'s missing.</p>');
+  h+='<section><h2>Is it right for you?</h2><p>It\'s usually a good fit when:</p><ul>'+li(c.fit)+'</ul>'+
+     (r?rep('who to offer it to','<div class="tablewrap"><table><thead><tr><th>When you see…</th><th>Ask…</th></tr></thead><tbody>'+
+       r.triggers.map(function(t){return '<tr><td>'+esc(t[0])+'</td><td>'+esc(t[1])+'</td></tr>';}).join('')+'</tbody></table></div>'):'')+'</section>';
+  h+='<section class="card"><h2>What\'s included</h2><ol class="steps">'+c.included.map(function(s){return '<li><div><h3>'+s[0]+'</h3><p>'+s[1]+'</p></div></li>';}).join('')+'</ol>'+
+     (r?rep('say this, not that','<div class="tablewrap"><table><thead><tr><th>Instead of…</th><th>Say…</th></tr></thead><tbody>'+
+       r.say.map(function(x){return '<tr><td>'+esc(x[0])+'</td><td>'+esc(x[1])+'</td></tr>';}).join('')+'</tbody></table></div>'):'')+'</section>';
+  h+='<section><h2>How it compares</h2><div class="tablewrap"><table class="cmp-table"><thead><tr><th>Program</th><th>What we watch</th><th>Visits</th><th>Best for</th></tr></thead><tbody>'+
+     c.compare.map(function(x,i){return '<tr'+(i===2?' class="hl"':'')+'><td><b>'+x[0]+'</b></td><td>'+x[1]+'</td><td>'+x[2]+'</td><td>'+x[3]+'</td></tr>';}).join('')+'</tbody></table></div></section>';
+  h+='<section><h2>A season with us</h2><div class="seasons">'+c.seasons.map(function(s){return '<div><span class="when">'+s[0]+'</span><p>'+s[1]+'</p></div>';}).join('')+'</div></section>';
+  if(r) h+='<section>'+rep('talk tracks: moving a client up to the full program','<p>Each track follows the same order: open with an up-front contract, find the pain with questions, bridge only to what they told you, give a real way out, then agree the next step.</p>'+
+     r.tracks.map(function(t){return '<details class="track"><summary><b>'+esc(t.title)+'</b> <span class="who">'+esc(t.who)+'</span></summary>'+
+       '<p><b>When:</b> '+esc(t.when)+'</p><p><b>Open:</b> <q>'+esc(t.ufc)+'</q></p><p><b>Find the pain:</b></p><ul>'+t.pain.map(function(q){return '<li><q>'+esc(q)+'</q></li>';}).join('')+'</ul>'+
+       '<p><b>Bridge:</b> <q>'+esc(t.bridge)+'</q></p><p><b>Real way out:</b> <q>'+esc(t.neg)+'</q></p><p><b>Next step:</b> <q>'+esc(t.close)+'</q></p>'+
+       (t.note?'<p class="tnote">'+esc(t.note)+'</p>':'')+'</details>';}).join('')+
+     '<p><b>Lock it in:</b> <q>'+esc(r.postsell)+'</q></p>')+'</section>';
+  h+='<section><h2>Add to it</h2><div class="options">'+c.addons.map(function(o){return '<div class="card"><h3>'+o[0]+'</h3><p>'+o[1]+(o[2]?' <a href="'+o[2]+'">How it works</a>':'')+'</p></div>';}).join('')+'</div></section>';
+  h+='<section><h2>What to expect</h2><div class="expect"><div class="card"><h3>What the program can do</h3><ul>'+li(c.can)+'</ul></div><div class="card"><h3>What it can\'t do</h3><ul>'+li(c.cannot)+'</ul></div></div>'+
+     (r?rep('keep it honest','<ul>'+r.honest.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>'):'')+'</section>';
+  h+='<section><h2>Common questions</h2>'+c.faq.map(function(f){return '<details><summary>'+f[0]+'</summary><p>'+f[1]+'</p></details>';}).join('')+
+     (r?rep('when they hesitate','<ul>'+r.objections.map(function(o){return '<li><b>'+esc(o[0])+'</b> <q>'+esc(o[1])+'</q>'+(o[2]?' '+esc(o[2]):'')+'</li>';}).join('')+'</ul>'):'')+'</section>';
+  h+='<footer><p>Our approach follows integrated pest management, the method recommended by university extension services: monitor, identify, treat only when needed, and use the least disruptive method that works.</p><p>Every property is different. Your RTEC arborist will recommend a program after walking your property with you.</p></footer>';
+  return h;
+}
+function sheetCpp(){
+  var c=CPP;
+  return '<div class="sheet">'+brandline()+
+    '<div class="top"><div><h1>'+c.name+'</h1><p class="lede">'+c.lede+'</p></div>'+ART.program+'</div>'+
+    '<div class="bl"><strong>The short version.</strong> '+c.bottom+'</div>'+
+    '<div class="cols"><div><h2>Is it right for you?</h2><ul>'+li(c.fit.slice(0,4))+'</ul>'+
+      '<h2>What\'s included</h2><ul>'+li(c.included.map(function(s){return '<b>'+s[0]+'.</b> '+s[1].split('. ')[0].replace(/\.$/,'')+'.';}))+'</ul></div>'+
+    '<div><h2>How it compares</h2><ul>'+li(c.compare.map(function(x){return '<b>'+x[0]+':</b> '+x[1]+'.';}))+'</ul>'+
+      '<h2>A season with us</h2><ul>'+li(c.seasons.map(function(s){return '<b>'+s[0]+':</b> '+s[1].split('. ')[0].replace(/\.$/,'')+'.';}))+'</ul>'+
+      '<h2>Add to it</h2><p>'+c.addons.map(function(o){return o[0];}).join(' · ')+'</p>'+
+      '<h2>Paying</h2><p>Card on file charged after each visit, an invoice after each visit, or prepay the season and save 5% when paid by February 28.</p></div></div>'+
+    writein()+
+    '<p class="src">Our approach follows integrated pest management, the method recommended by university extension services. Your RTEC arborist will recommend a program after walking your property with you.</p></div>';
+}
 var view=document.getElementById('view'), tog=document.getElementById('repToggle'), current='home';
 function setRep(on){on=on&&!CLIENT_ONLY;document.body.classList.toggle('show-rep',on);tog.checked=on;}
 if(CLIENT_ONLY) tog.parentNode.hidden=true;
@@ -1026,13 +1076,13 @@ function route(){
   var h=(location.hash||'').replace('#',''), wantRep=/-rep$/.test(h), k=h.replace(/-rep$/,'');
   if(h==='rep'){k=current;wantRep=true;}
   if(/^print-/.test(h)){var pk=h.slice(6);
-    if(G[pk]||pk==='program'){document.body.classList.add('printing');current=h;view.innerHTML=pk==='program'?sheetProgram():sheet(pk);document.title=(pk==='program'?'Plant Health Care Programs':G[pk].name)+' · RTEC leave-behind';return;}}
+    if(G[pk]||pk==='program'||pk==='cpp'){document.body.classList.add('printing');current=h;view.innerHTML=pk==='program'?sheetProgram():pk==='cpp'?sheetCpp():sheet(pk);document.title=(pk==='program'?'Plant Health Care Programs':pk==='cpp'?CPP.name:G[pk].name)+' · RTEC leave-behind';return;}}
   document.body.classList.remove('printing');
-  if(!G[k] && k!=='program') k='home';
+  if(!G[k] && k!=='program' && k!=='cpp') k='home';
   if(wantRep) setRep(true);
   current=k;
-  view.innerHTML = k==='home'?home():k==='program'?program():guide(k);
-  document.title = k==='home'?'RTEC Tree Care Guides':k==='program'?'Plant Health Care Programs · RTEC':G[k].name+' · RTEC';
+  view.innerHTML = k==='home'?home():k==='program'?program():k==='cpp'?cpp():guide(k);
+  document.title = k==='home'?'RTEC Tree Care Guides':k==='program'?'Plant Health Care Programs · RTEC':k==='cpp'?CPP.name+' · RTEC':G[k].name+' · RTEC';
   if(G[k]) wire(k);
   window.scrollTo(0,0);
 }

@@ -156,7 +156,7 @@ var CARDS=[
  ['hwa','Horticultural oil','A light, plant-safe oil that smothers the insects'],
  ['hwa','Crawlers','The tiny young that spread on wind, birds and deer']
 ];
-var TOPIC={all:'All topics',program:'PHC programs',eab:'Ash borer',slf:'Lanternfly',boxwood:'Boxwood',hwa:'Hemlock adelgid',scale:'Scale',bls:'Leaf scorch',soil:'Soil & roots',winterprune:'Winter pruning',winterprotect:'Winter protection',ornamental:'Ornamental maintenance pruning',lacebug:'Lace bugs',mites:'Spider mites',bagworm:'Bagworms',jbeetle:'Japanese beetles',anthracnose:'Anthracnose',bld:'Beech leaf disease',construction:'Construction',crz:'Root zone restoration',tgr:'Growth regulator',mosquito:'Mosquito & tick'};
+var TOPIC={all:'All topics',program:'PHC programs',cpp:'Canopy Protection',eab:'Ash borer',slf:'Lanternfly',boxwood:'Boxwood',hwa:'Hemlock adelgid',scale:'Scale',bls:'Leaf scorch',soil:'Soil & roots',winterprune:'Winter pruning',winterprotect:'Winter protection',ornamental:'Ornamental maintenance pruning',lacebug:'Lace bugs',mites:'Spider mites',bagworm:'Bagworms',jbeetle:'Japanese beetles',anthracnose:'Anthracnose',bld:'Beech leaf disease',construction:'Construction',crz:'Root zone restoration',tgr:'Growth regulator',mosquito:'Mosquito & tick'};
 CARDS=CARDS.concat([
  ['program','Integrated pest management (IPM)','We look first and treat only what needs it'],
  ['program','Monitoring / scouting','An arborist checks your trees through the season'],
@@ -202,7 +202,11 @@ CARDS=CARDS.concat([
  ['tgr','Basal soil drench','Liquid applied into the soil right at the base of the trunk'],
  ['mosquito','Source reduction','Getting rid of the standing water where mosquitoes breed'],
  ['mosquito','Larvicide (Bti)','A natural treatment for water you can\'t empty'],
- ['mosquito','Minimum-risk pesticide','A product made from ingredients the EPA treats as minimum risk, like cedar and peppermint oil']
+ ['mosquito','Minimum-risk pesticide','A product made from ingredients the EPA treats as minimum risk, like cedar and peppermint oil'],
+ ["cpp", "PHCI visit", "An inspection visit: an arborist checks every tree and shrub"],
+ ["cpp", "Canopy Protection Program", "Our most complete care: five or more inspection visits a season, treating what we find"],
+ ["cpp", "Resilience Support", "A soil treatment that helps trees defend against some root diseases"],
+ ["cpp", "Bio-stim / soil care visit", "Feeding the soil so roots stay strong, on its own visit day"]
 ]);
 
 /* question bank: id, guide, scenario, correct, [wrong...], why */
@@ -426,7 +430,12 @@ var Q=[
  ['mq2','mosquito','A new client wants the mosquito program and asks to be invoiced after each visit. What do you tell them?',
   "The mosquito program is paid in advance for the season, so let's set that up first.",
   ["Sure, we'll invoice after each visit.","Pay at the end of the season.","AutoPay per visit is fine for mosquito."],
-  'Safe-Shield is prepay only. Get payment in place before anything is scheduled.']
+  'Safe-Shield is prepay only. Get payment in place before anything is scheduled.'],
+ ["cp1", "cpp", "At a renewal walk, a client with a targeted hemlock program has a big oak by the drive that nobody is watching. Best way to start?", "\"Besides the hemlocks, which trees here would you hate to lose?\"", ["\"You really need our full program for the oak too.\"", "\"Your oak is probably infested. Let's upgrade you.\"", "\"Most clients move up to the Canopy Protection Program. Shall I sign you up?\""], "Ask before you tell. Let the client name the tree that matters, then bridge to the program."],
+ ["cp2", "cpp", "A client asks, \"So the Canopy Protection Program means you spray five times a year?\" Best answer?", "No. It's five or more inspection visits. We look at every tree and shrub and treat only what needs it.", ["Yes, five full sprays of everything.", "We spray at every visit, to be safe.", "Only if you pay for the premium tier."], "Inspection first, treatment only when it's worth it. That's the value, and it's the truth."],
+ ["cp3", "cpp", "You're the CSR. A caller asks, \"What does the Canopy Protection Program cost?\" What do you say?", "Our arborist prices it after looking at your trees, so it fits what you have. Can I have them call you?", ["It's usually around a few hundred dollars a visit.", "It's 5% more than last year.", "It's the same price for every property."], "CSRs never quote a price or a percentage. The price comes from the arborist's proposal."],
+ ["cp4", "cpp", "A client says the hemlocks are the only plants they care about, and there's nothing else of value on the property. Best response?", "Then the targeted program is probably the right fit. Is there anything else here you'd be upset to lose?", ["You'll regret it if you don't take the full program.", "The full program is required for hemlock treatment.", "Let me just add the full program and you can cancel later."], "The way out you offer has to be real. Right-size the program; trust is worth more than one upsell."],
+ ["cp5", "cpp", "At the yearly review, a Canopy Protection client mentions the boxwoods by the door came out of winter brown. Best next line?", "\"How did that look to you? Winter Protection can cut that browning a lot, though it can't promise none. Worth adding?\"", ["\"Winter Protection guarantees no browning.\"", "\"Let me add every add-on so you're fully covered.\"", "\"Brown boxwoods mean they're dying; replace them.\""], "Match one add-on to what the client told you, and say honestly what it can't do."]
 ];
 
 /* ---------- helpers ---------- */
